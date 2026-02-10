@@ -1,0 +1,24 @@
+{
+  "name": "electron",
+  "version": "1.0.0",
+  "description": "aprendendo Electron",
+  "homepage": "https://github.com/JoaoPedroCintra/Electron#readme",
+  "bugs": {
+    "url": "https://github.com/JoaoPedroCintra/Electron/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoaoPedroCintra/Electron.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1" ,
+    "start":"electron ."
+  },
+  "devDependencies": {
+    "electron": "^40.2.1"
+  }
+}
